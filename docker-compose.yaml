@@ -1,0 +1,6 @@
+services:
+  task_runner:
+    build: .
+    volumes:
+      - ./logs:/task/logs
+    tty: true
